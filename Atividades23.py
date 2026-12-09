@@ -1,0 +1,2 @@
+#Defina um número secreto no código. Crie um while onde o jogador tenta adivinhar .
+#Se o cute for maior que 42, diga "Chutou alto! Tente um menor.". Se for menor, diga " Chutou baixo! Tente um maior". Conte quantas tentativas ele precisou até acertar!
