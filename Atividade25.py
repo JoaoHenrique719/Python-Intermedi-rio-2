@@ -1,0 +1,2 @@
+#Peça um número inteiro ao usuário; Use um laço for para testar por quantos números ele consegue ser dividido com resto zero (%).
+# ' Se ele tiver exatamente 2 divisores (1 e ele mesmo), imprima "É um número primo!"
